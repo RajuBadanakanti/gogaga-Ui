@@ -1,0 +1,7 @@
+@import "tailwindcss"; /* Tailwind plugin */
+
+
+@theme {
+  --font-ui: "Inter", system-ui, sans-serif;
+  --font-price: "DM Sans", system-ui, sans-serif;
+}
