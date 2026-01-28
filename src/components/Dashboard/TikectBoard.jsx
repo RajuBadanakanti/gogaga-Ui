@@ -164,7 +164,7 @@ const TicketBoard = () => {
             </section>
 
 
-        </div>
+        </div> 
 
         <ul className="w-full flex flex-row justify-between items-start flex-wrap overflow-y-scroll">
             {CARD_DUMMY_CONTENT.map((each) => <Card cardDetails={each}/>)}
